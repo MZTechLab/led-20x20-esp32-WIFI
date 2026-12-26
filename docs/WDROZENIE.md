@@ -48,7 +48,7 @@ Zasilacz USB i oryginalny tor zasilania muszą wystarczać dla poboru lampek. Ni
 Sklonuj projekt i utwórz lokalne pliki:
 
 ```bash
-git clone https://github.com/michalzubryk/led-20x20-esp32-WIFI.git
+git clone https://github.com/MZTechLab/led-20x20-esp32-WIFI.git
 cd led-20x20-esp32-WIFI
 cp esp32_led_standalone/wifi_secrets.example.h esp32_led_standalone/wifi_secrets.h
 cp esp32_led_standalone/remote_secrets.example.h esp32_led_standalone/remote_secrets.h
